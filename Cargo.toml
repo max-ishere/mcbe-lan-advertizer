@@ -10,7 +10,7 @@ categories = ["command-line-utilities", "games", "network-programming"]
 keywords = ["cli", "minecraft", "mcbe", "mcpe", "mc-lan-games"]
 
 [dependencies]
-rand = "0.8"
+rand = "0.9"
 thiserror = "1.0"
 anyhow = "1.0"
 [dependencies.clap]
